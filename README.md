@@ -2,7 +2,8 @@
 
 A simple and beginner-friendly **Solidity smart contract** that securely records and updates patient vitals (like heart rate, temperature, and blood pressure) **on the blockchain**.  
 
-![WhatsApp Image 2025-10-29 at 13 59 09_acace5ac](https://github.com/user-attachments/assets/d4747d50-60a4-407f-9d2c-50c24d91ab67)
+<img width="1920" height="1023" alt="image" src="https://github.com/user-attachments/assets/99560f28-ddf8-4bdd-ace0-932f9a54425e" />
+
 
 
 ## 🧠 Project Description  
